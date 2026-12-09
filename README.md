@@ -1,0 +1,6 @@
+# Ashen Vale — Iron & Mist (3D prototype)
+Upload the contents of this directory to a static site (GitHub Pages works) and open index.html. Internet connectivity to jsDelivr is needed for Three.js r160. No backend.
+Keyboard: WASD, Shift sprint, J light, hold/release K heavy, L dodge, Q timed parry, F flask, E rest/loot, Space jump, M mount. Drag the scene to orbit, or use touch controls. Control size slider adjusts the thumb UI. Stats costs 30 runes each at a glowing waystone.
+Explore the ruins northwest and northeast of spawn (world coordinates 33,-35 and -60,-72); a field rider patrols 38,36 and the castle sentinel guards -60,-94. Loot chests grant weapons and a stamina talisman.
+Modules: MobileTouchUI, PBRVisualsAndVFX, CombatAndParrySystem, OpenWorldContentManager integrate the original terrain streamer, animator and combat foundation.
+Limitations: procedural rigid articulated meshes, layered plates and animated cape joints, roughness-map PBR with distance fog (not volumetric), instanced grass/rocks, near chunk detail. No baked AO or production skeletal skinning. Existing IK simulation runs but rendered gait is simplified; no collision/navmesh or projectile simulation yet. Browser/device performance and haptics (especially iPad Safari) require device testing. Progress is session-only. Original test.cjs covers base systems. 

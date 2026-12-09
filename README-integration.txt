@@ -1,0 +1,1 @@
+Full game integration from Knight Lab v9. Upload all files together. Original lab clips retained; attack 2/3 omitted. Browser testing required. Camera distance 3.7, FOV 48. Jump and mount use existing gameplay with no dedicated knight clips. Three.js CDN required.
